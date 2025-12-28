@@ -1,0 +1,16 @@
+id
+name
+email
+password
+phone
+role
+profile_picture
+address
+email_verified
+created_at
+updated_at
+birth_date
+city
+nik
+remember_token
+bio
